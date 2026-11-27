@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# C / STM32 构建产物
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.axf
+*.map
+*.crf
+*.lst
+Debug/
+Release/
+Objects/
+Listings/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
